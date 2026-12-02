@@ -5,7 +5,7 @@ tbrandall33@gmail.com · https://www.linkedin.com/in/tyler-randall-130509369
 
 ## About me
 
-I'm a Junior Electrical Engineer at BYU looking. I enjoy investigating math and physics-heavy problems, and simulating, designing, and building systems to study those problems. This portfolio documents my work in EC EN 340 (Electronic Circuit Design I) and will grow to include other projects.
+I'm a Junior Electrical Engineer at BYU interested in Signal Processing, Communications, and Information Theory. I enjoy investigating math and physics-heavy problems, and simulating, designing, and building systems to study those problems. This portfolio documents my work in EC EN 340 (Electronic Circuit Design I) and will grow to include other projects.
 
 ## Skills shown in this portfolio
 
@@ -26,5 +26,5 @@ I'm a Junior Electrical Engineer at BYU looking. I enjoy investigating math and 
 
 ## Design Journey
 
-Taking a step back and digging into the math or doing things by hand is sometimes a great first step. Jumping into things too crazily at the beginning can results in a lot of testing, failure, and repeated inefficient trials. [Design Journey](design-journey-BYUaims.md)
+Taking a step back and digging into the math or doing things by hand is sometimes a great first step. Jumping into things too crazily at the beginning can results in a lot of testing, failure, and repeated inefficient trials. [Design Journey](05-design-journey-BYUaims.md)
 
