@@ -1,6 +1,6 @@
 # Design Journey
 
-**As of:** 11/10/2026
+**As of:** 12/1/2026
 
 ## What I've learned so far
 
@@ -21,7 +21,8 @@
 11/10/26: PCB was completed, and design simulations studied. All that's left is building the physical board by soldering on the components and then testing against the light.
 
 ## BYU Aims
-Through this process, I have felt been a part of and helped build a more covenant community at BYU. This one of the aims, and I'm grateful for my peers and mentors who have helped me on this project to become a better engineer and person. I've learned to work better with my teammates, and also love and to connect with more of my peers that I didn't know before as we struggle through the same concepts and work in junior core. It's been a humbling and wholesome experience as I've met talented people and friends.
+1. Through this process, I have felt been a part of and helped build a more covenant community at BYU. It's helped me build my character substantially, which is one of the BYU aims, and I'm grateful for my peers and mentors who have helped me on this project to become a better engineer and person. I've learned to work better with my teammates, and also love and to connect with more of my peers that I didn't know before as we struggle through the same concepts and work in junior core. It's been a humbling and wholesome experience as I've met talented people and friends.
+2. This process has been very intellectually enlarging for me. It's required late nights studying and preparing for exams, evenings spent debugging and frustrating over labs, and digging into content with peers. Everything we learn in our classes is starting to connect back to one another in a beatiful way that is exciting. It makes motivated to continue learning, expanding my understanding, and applying that understanding to new projects and work.
 
 
 
