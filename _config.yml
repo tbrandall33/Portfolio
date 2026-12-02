@@ -10,19 +10,10 @@ relative_links:
   enabled: true
   collections: false
 
-# used by the nav bar in _layouts/default.html below
 nav:
   - title: Home
     url: /
   - title: Projects
-    url: /projects/
-  - title: Experience
-    url: /experience/
-  - title: About
-    url: /about/
+    url: /ECEN_340_Portfolio/00-README.html
   - title: Design Journey
-    url: /design-journey/
-  - title: BYU Aims
-    url: /aims/
-  - title: AI Use
-    url: /ai-use/
+    url: /ECEN_340_Portfolio/05-design-journey-BYUaims.html
