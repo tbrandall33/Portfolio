@@ -13,7 +13,13 @@ relative_links:
 nav:
   - title: Home
     url: /
-  - title: Projects
+  - title: Class Projects
     url: /ECEN_340_Portfolio/00-README.html
   - title: Design Journey
     url: /ECEN_340_Portfolio/05-design-journey-BYUaims.html
+  - title: Research Contributions
+    url: /Research_contributions/00-README.html
+  - title: Extracurricular Projects
+    url: /Extracurricular_projects/00-README.html
+  - title: Hobbies
+    url: /Hobbies/00-README.html
