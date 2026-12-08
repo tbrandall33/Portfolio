@@ -19,7 +19,7 @@ I'm an electrical engineering student at Brigham Young University, graduating in
 
 ## Circuit Design Projects
 
-[Circuit Design Class Portfolio](ECEN_340_portfolio/00-README.md)
+[Circuit Design Class Portfolio](/ECEN_340_Portfolio/00-README.md)
 
 ---
 
