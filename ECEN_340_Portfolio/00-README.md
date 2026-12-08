@@ -28,3 +28,6 @@ I'm a Junior Electrical Engineer at BYU interested in Signal Processing, Communi
 
 Taking a step back and digging into the math or doing things by hand is sometimes a great first step. Jumping into things too crazily at the beginning can results in a lot of testing, failure, and repeated inefficient trials. [Design Journey](05-design-journey-BYUaims.md)
 
+## Use of AI
+[AI Declaration](06-AI_declaration.md)
+

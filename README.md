@@ -25,15 +25,16 @@ I'm an electrical engineering student at Brigham Young University, graduating in
 
 ## Talents and Strengths
 
-- **[Strength, e.g. debugging hardware]:** [one sentence of evidence, linking to the project where it happened]
-- **[Strength]:** [evidence]
-- **[Strength]:** [evidence]
-- **Tools:** [SPICE or simulator, scope, soldering, MATLAB, etc.]
+- **[Diligence and Persistence]:** [one sentence of evidence, linking to the project where it happened]
+- **[Focus and Motivation]:** 
+- **[Problem-solving and Debugging]:** 
+- **[Organization and Leadership]:** 
+- **Tools and Skills:** [NGspice, KiCad, SageMath, Python, MATLAB, Latex, Git]
 
 ---
 
 ## Hobbies
 
-- [Hobby]: [Running and Exercise]
-- [Hobby]: [Outdoors and Exploring]
-- [Hobby]: [Music and Learn]
+- [Running and Exercise]
+- [Outdoors and Exploring]: 
+- [Music] 
