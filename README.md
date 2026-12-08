@@ -11,7 +11,7 @@ I'm an electrical engineering student at Brigham Young University, graduating in
 
 **I'm looking for:** Any opportunity involving research related to my above interests!
 
-[Download my resume (PDF)](resume.pdf) · [Email](mailto:your-email@example.com) · [LinkedIn](https://www.linkedin.com/in/your-handle)
+[Download my resume (PDF)](resume.pdf) · [Email](mailto:tbrandall33@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tyler-randall-130509369 )
 
 <br clear="right">
 
@@ -25,16 +25,16 @@ I'm an electrical engineering student at Brigham Young University, graduating in
 
 ## Talents and Strengths
 
-- **[Diligence and Persistence]:** [one sentence of evidence, linking to the project where it happened]
-- **[Focus and Motivation]:** 
-- **[Problem-solving and Debugging]:** 
-- **[Organization and Leadership]:** 
-- **Tools and Skills:** [NGspice, KiCad, SageMath, Python, MATLAB, Latex, Git]
+- **Diligence and Persistence:** 
+- **Focus and Motivation:** 
+- **Problem-solving and Debugging:** 
+- **Organization and Leadership:** 
+- **Tools and Skills:** NGspice, KiCad, SageMath, Python, MATLAB, Latex, Git
 
 ---
 
 ## Hobbies
 
-- [Running and Exercise]
-- [Outdoors and Exploring]: 
-- [Music] 
+- Running and Exercise
+- Outdoors and Exploring 
+- Music
