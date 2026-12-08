@@ -14,8 +14,11 @@ After, I designed the traces on the board, carefully placing components to allow
 
 ## Result
 [PCB schematic](pcb_schematic.png)
+
 [PCB board layout](pcb_board_layout.png)
+
 [Printed board image](printed_board.png)
+
 The resulting board was well-spaced and designed. Unforunatelty we're going with the design of my partner, so we may never get to test the board physically, but I'm proud of the skills I developed while practicing and developing this product.
 
 ## What went wrong, and what I changed

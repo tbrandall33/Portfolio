@@ -1,6 +1,6 @@
 # Tyler Randall
 
-**Electrical Engineering / 2028 · Brigham Young University**
+**Electrical Engineering / 2028 · Brigham Young University** ·
 tbrandall33@gmail.com · https://www.linkedin.com/in/tyler-randall-130509369 
 
 ## About me

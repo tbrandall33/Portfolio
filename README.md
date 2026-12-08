@@ -1,2 +1,39 @@
-This is a working portfolio meant to highlight projects I'm currently working or worked on. PDF resume can be downloaded to view.
-[Circuit Design Projects](ECEN_340_Portfolio/00-README.md)
+---
+title: Tyler Randall
+description: Electrical engineering portfolio · BYU · Class of 2028
+---
+
+<img src="headshot.png" alt="Tyler Randall" width="220" align="right">
+
+## About Me
+
+I'm an electrical engineering student at Brigham Young University, graduating in 2028. I've always been interested in physics, mathematics, chemistry, and computer technology. I'm especially piqued about the rise of quantum computing, AI development, and space exploration. I graduated from Corner Canyon in 2022 as Valedictorian, and grew up being involved in many activities, including competitive soccer, basketball, and baseball, and played piano, clarinet, and saxophone regularly. I come from a large family, love spending time outdoors, exercising, playing music, and learning new things and exploring new places.
+
+**I'm looking for:** Any opportunity involving research related to my above interests!
+
+[Download my resume (PDF)](resume.pdf) · [Email](mailto:your-email@example.com) · [LinkedIn](https://www.linkedin.com/in/your-handle)
+
+<br clear="right">
+
+---
+
+## Circuit Design Projects
+
+[Circuit Design Class Portfolio](ECEN_340_portfolio/00-README.md)
+
+---
+
+## Talents and Strengths
+
+- **[Strength, e.g. debugging hardware]:** [one sentence of evidence, linking to the project where it happened]
+- **[Strength]:** [evidence]
+- **[Strength]:** [evidence]
+- **Tools:** [SPICE or simulator, scope, soldering, MATLAB, etc.]
+
+---
+
+## Hobbies
+
+- [Hobby]: [Running and Exercise]
+- [Hobby]: [Outdoors and Exploring]
+- [Hobby]: [Music and Learn]
