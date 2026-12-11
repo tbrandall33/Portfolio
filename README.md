@@ -11,7 +11,7 @@ I'm an electrical engineering student at Brigham Young University, graduating in
 
 **I'm looking for:** A research and development position involving Signal Processing, Telecommunications, Information and Coding Theory, Quantum or Machine Learning Algorithms, or RF engineering. 
 
-[Download my resume (PDF)](resume.pdf) · [Email](mailto:tbrandall33@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tyler-randall-130509369 )
+[Email](mailto:tbrandall33@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tyler-randall-130509369 )
 
 <br clear="right">
 
