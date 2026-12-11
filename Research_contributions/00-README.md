@@ -6,8 +6,8 @@ Over the past few years, I've worked for Dr. Willie Harrison at BYU in a lab wor
 
 ## Skills shown in this portfolio
 
-| Skill | Where it shows up |
-|---|---|
+| Skill | 
+|---|
 | Cryptanalysis and Literature Review |
 | Cryptosystem attack development and simulation |
 | Team software development |
