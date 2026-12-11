@@ -8,23 +8,23 @@ Over the past few years, I've worked for Dr. Willie Harrison at BYU in a lab wor
 
 | Skill | Where it shows up |
 |---|---|
-| Cryptanalysis and Literature Review | [See below] |
-| Cryptosystem attack development and simulation | [See below] |
-| Team software development | [See below] |
+| Cryptanalysis and Literature Review |
+| Cryptosystem attack development and simulation |
+| Team software development |
 
 
 ## Publications
 
-1. **Applications of Post-Quantum Cryptography based on Quasi-Cyclic codes to Aeronautical Mobile Telemetry** — 
-2. **"Radio Implementation and Interception of a Concatenated McEliece-based Cryptosystem"** —  
-3. **Cryptanalysis of the Dual Concatenated McEliece** — 
+1. **Applications of Post-Quantum Cryptography based on Quasi-Cyclic codes to Aeronautical Mobile Telemetry** — Cliff Aggen Graduate Second Best Paper Award
+2. **"Radio Implementation and Interception of a Concatenated McEliece-based Cryptosystem"** —  Cliff Aggen Undergraduate Second Best Paper Award
+3. **Cryptanalysis of the Dual Concatenated McEliece** — In Progress
 
-
-## Honors and Awards
-
-Taking a step back and digging into the math or doing things by hand is sometimes a great first step. Jumping into things too crazily at the beginning can results in a lot of testing, failure, and repeated inefficient trials. 
 
 ## In depth Summary
+In my research, I started out diving into the background of Information and Coding Theory, and how it applies to Post-Quantum Cryptography. This took weeks and months of diving into literature, learning about code structures, and how those structures can be utilized in security. I participated in co-authoring the first paper listed above with a Master's student, which summarized NIST cryptosystem candidates and considerations for applying them to a telemetry setting with aeronautical vehicles. We presented on this paper at the ITC conference in 2025 and won an award.
 
+Afterwards, we discovered a proposed cryptosystem that we've deemed the Concanated McEliece Cryptosystem, which we proved to be weak when performing Information Set Decoding on the Dual Code of the public key, and then performing a new attack called The Attack on the Sum of Two Codewords. We are currently writing a paper intended for the IEEE Transactions on Information Forensics and Security journal summarizing the attack. I took heavily in the development of this paper, especially in building the class that instantiates the cryptosystem, code to parallize the attack and run it on BYU's supercomputer, and a summary of those simulation results in the paper.
+
+We then implemented this attack over-the-air, and reported and presented on our findings at the ITC conference in 2026, and won another award for our research and implementation.
 
 
