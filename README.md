@@ -33,6 +33,17 @@ I'm an electrical engineering student at Brigham Young University, graduating in
 
 ---
 
+## Honors and Awards
+
+- **Masonic Foundation of Utah Scholarship** | 2026–27
+- **Clifford Aggen Award, 2nd Place** — ITC Conference Undergraduate Paper Competition ($750) | 2026
+- **BYU Engineering Leadership Certificate Program** | 2025–28
+- **College of Engineering Dean’s List** | Winter 2026 & 2025
+- **Clifford Aggen Award, 2nd Place** — ITC Conference Graduate Paper Competition ($1,000) | 2025
+- **Mission Leadership** (Zone Leader, District Leader, Trainer) — Bolivia | 2022–2024
+
+---
+
 ## Hobbies
 
 - Running and Exercise
